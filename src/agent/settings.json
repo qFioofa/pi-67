@@ -1,0 +1,15 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "theme": "pi-67",
+  "tuiMode": "fullscreen",
+  "quietStartup": "header",
+  "fullscreenScrollbar": "always",
+  "terminal": {
+    "clearOnShrink": true,
+    "showTerminalProgress": true
+  },
+  "extensions": [
+    "extensions/pi-67"
+  ],
+  "lastChangelogVersion": "1.8.0"
+}

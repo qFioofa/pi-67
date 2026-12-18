@@ -1,0 +1,26 @@
+# Nix
+result
+result-*
+.direnv/
+
+# Node
+node_modules/
+
+# Backups
+*.backup.*
+
+# Secrets
+*.key
+.env
+
+# Pi runtime state (created when running with --agent-dir ../src/agent)
+auth.json
+mcp-auth.json
+models-store.json
+pi-board.json
+pi-board.json.tmp
+trust.json
+trust.json.lock
+sessions/
+logs/
+docs/rendered/
